@@ -38,7 +38,6 @@ if (prefersReducedMotion || !("IntersectionObserver" in window)) {
   });
 }
 
-
 /* MOBILE CARD POP-IN OBSERVER */
 
 const mobileCards = document.querySelectorAll(
@@ -246,3 +245,4 @@ if (window.matchMedia("(max-width: 760px)").matches) {
     grid.addEventListener("pointerdown", (event) => lightCells(event.clientX, event.clientY));
   }
 })();
+
